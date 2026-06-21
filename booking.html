@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+Book Lesson - Overcommer Driving Academy
+</title>
+
+
+<style>
+
+body{
+
+margin:0;
+font-family:Arial,sans-serif;
+background:#0b0b0b;
+color:white;
+
+}
+
+
+header{
+
+background:#000;
+padding:25px;
+text-align:center;
+border-bottom:2px solid gold;
+
+}
+
+
+header h1{
+
+color:#FFD700;
+
+}
+
+
+.container{
+
+max-width:500px;
+margin:auto;
+padding:20px;
+
+}
+
+
+.card{
+
+background:white;
+color:black;
+padding:20px;
+border-radius:15px;
+margin-bottom:20px;
+
+}
+
+
+
+.gold{
+
+color:#FFD700;
+
+}
+
+
+input,select{
+
+width:100%;
+padding:12px;
+margin:8px 0;
+box-sizing:border-box;
+
+}
+
+
+
+button,.btn{
+
+width:100%;
+padding:14px;
+margin-top:15px;
+background:#FFD700;
+color:#000;
+border:none;
+border-radius:8px;
+font-weight:bold;
+cursor:pointer;
+text-decoration:none;
+display:block;
+text-align:center;
+
+}
+
+
+
+.price{
+
+background:#111;
+color:white;
+padding:15px;
+border-radius:10px;
+border:1px solid gold;
+
+}
+
+
+footer{
+
+background:#000;
+text-align:center;
+padding:20px;
+border-top:2px solid gold;
+
+}
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+
+<header>
+
+
+<h1>
+OVERCOMMER DRIVING ACADEMY
+</h1>
+
+
+<p>
+Learn Today, Drive Tomorrow
+</p>
+
+
+</header>
+
+
+
+
+
+<div class="container">
+
+
+
+
+
+<div class="card">
+
+
+<h2 class="gold">
+Training Packages
+</h2>
+
+
+
+<div class="price">
+
+
+<h3>
+With Learner's Licence
+</h3>
+
+
+<p>
+🚗 Code 8 - R2,500
+</p>
+
+
+<p>
+🚚 Code 10 - R3,500
+</p>
+
+
+</div>
+
+
+<br>
+
+
+<div class="price">
+
+
+<h3>
+Without Learner's Licence
+</h3>
+
+
+<p>
+📚 Learner Licence Classes - R700
+</p>
+
+
+<p>
+🚗 Code 8 Complete - R3,200
+</p>
+
+
+<p>
+🚚 Code 10 Complete - R3,800
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<h2>
+Book Your Lesson
+</h2>
+
+
+
+
+<input 
+id="name"
+placeholder="Full Name">
+
+
+
+<input 
+id="phone"
+placeholder="Phone Number">
+
+
+
+<input 
+id="email"
+placeholder="Email Address">
+
+
+
+
+
+<select id="package">
+
+
+<option>
+Select Package
+</option>
+
+
+<option>
+Code 8
+</option>
+
+
+<option>
+Code 10
+</option>
+
+
+<option>
+Learner Licence Classes
+</option>
+
+
+<option>
+Driving Test Preparation
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+<select id="licence">
+
+
+<option>
+Do you have Learner's Licence?
+</option>
+
+
+<option>
+Yes
+</option>
+
+
+<option>
+No
+</option>
+
+
+
+</select>
+
+
+
+
+
+<input 
+id="date"
+type="date">
+
+
+
+<input 
+id="time"
+type="time">
+
+<button onclick="bookLesson()">
+  
+<a class="btn"
+href="https://wa.me/27714172950?text=Hello%20Overcommer%20Driving%20Academy,%20I%20want%20to%20book%20a%20driving%20lesson"
+target="_blank">
+</a>
+Submit Booking on WhatsApp
+</button>
+</div>
+
+<div class="card">
+
+
+<h2 class="gold">
+Contact Details
+</h2>
+
+
+
+<p>
+📞 071 417 2950
+</p>
+
+
+<p>
+📞 079 861 6035
+</p>
+
+
+<p>
+📧 overcommerdriving@gmail.com
+</p>
+
+
+<p>
+📍 60 Hans Van Rensburg Street,
+Palm Centre No.3, Polokwane
+</p>
+
+
+
+
+
+<a class="btn"
+
+href="https://www.google.com/maps/search/?api=1&query=60+Hans+Van+Rensburg+Street+Palm+Centre+No.3+Polokwane"
+
+target="_blank">
+
+Open Google Maps
+
+</a>
+
+
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+<footer>
+
+
+<p>
+Executive President: MKJ Mamashela
+</p>
+
+
+</footer>
+
+
+
+
+
+
+<script type="module" src="booking.js"></script>
+
+
+
+</body>
+
+
+</html>
